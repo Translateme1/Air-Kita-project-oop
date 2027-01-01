@@ -4,7 +4,7 @@ public class HouseHold implements Inspectable {
     private final String HouseHoldId;
     private final String HeadOfFamily;
     private final String address;
-    private final boolean HasCleanWater;
+    private boolean HasCleanWater;
 
     public HouseHold(String HouseHoldId, String HeadOfFamily, String address, boolean HasCleanWater) {
         if (HouseHoldId == null || HouseHoldId.isBlank()) {
@@ -31,8 +31,11 @@ public class HouseHold implements Inspectable {
     public String getAddress() {
         return address;
     }
-    public boolean isHasCleanWater() {
+    public boolean HasCleanWater() {
         return HasCleanWater;
+    }
+    public void setWaterAccess(boolean HasCleanWater) {
+        this.HasCleanWater = HasCleanWater;
     }
 
     @Override
